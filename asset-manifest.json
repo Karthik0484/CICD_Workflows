@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/CICD_Workflows/static/css/main.3efb6ec6.css",
+    "main.js": "/CICD_Workflows/static/js/main.7c276151.js",
+    "static/js/453.18e1a2b4.chunk.js": "/CICD_Workflows/static/js/453.18e1a2b4.chunk.js",
+    "index.html": "/CICD_Workflows/index.html",
+    "main.3efb6ec6.css.map": "/CICD_Workflows/static/css/main.3efb6ec6.css.map",
+    "main.7c276151.js.map": "/CICD_Workflows/static/js/main.7c276151.js.map",
+    "453.18e1a2b4.chunk.js.map": "/CICD_Workflows/static/js/453.18e1a2b4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3efb6ec6.css",
+    "static/js/main.7c276151.js"
+  ]
+}
